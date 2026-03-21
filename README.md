@@ -154,6 +154,7 @@
 
 #### Large Language Model Based Diffusion Policy
 
+- **ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning**, arXiv  2026. [[paper](https://arxiv.org/abs/2602.11236)] [[code](https://github.com/amap-cvlab/ABot-Manipulation)] [[website](https://amap-cvlab.github.io/ABot-Manipulation/)] 
 - **DISCO: Language-Guided Manipulation with Diffusion Policies and Constrained Inpainting**, RA-L  2025. [[paper](https://arxiv.org/abs/2406.09767)]
 - **CodeDiffuser: Attention‑Enhanced Diffusion Policy via VLM‑Generated Code for Instruction Ambiguity**, RSS  2025. [[paper](https://arxiv.org/abs/2506.16652)]
 - **ChatVLA: Unified Multimodal Understanding and Robot Control with Vision-Language-Action Model**, arXiv  2025. [[paper](https://arxiv.org/abs/2502.14420)]
