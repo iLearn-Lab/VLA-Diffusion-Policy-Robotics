@@ -1,12 +1,28 @@
+<div align="center">
+  
 # A Survey on Diffusion Policy for Robotic Manipulation
 
+</div>
+
+<div align="center">
+Mingchen&nbsp;Song,
+<a target="_blank" href="https://homepage.hit.edu.cn/dengxiang">Xiang&nbsp;Deng</a>,
+Zhiling&nbsp;Zhou,
+Jie&nbsp;Wei,
+<a target="_blank" href="https://ieeexplore.ieee.org/author/37087008154">Weili&nbsp;Guan</a>,
+<a target="_blank" href="https://scholar.google.com/citations?hl=en&user=yywVMhUAAAAJ">Liqiang&nbsp;Nie</a>
+<br>
+</div>
+
+<br>
+
+🔥 Since 2022, research on diffusion policies for robotic manipulation has demonstrated consistently superior performance compared to traditional methodologies across diverse tasks. Despite the rapid growth and promising results in this field, there remains a notable absence of comprehensive survey literature that systematically analyzes and synthesizes developments in this evolving research field.
 
 
 <div style="text-align: center;">
   <img src="./timeline.jpg" alt="image info">
 </div>
 
-🔥 Since 2022, research on diffusion policies for robotic manipulation has demonstrated consistently superior performance compared to traditional methodologies across diverse tasks. Despite the rapid growth and promising results in this field, there remains a notable absence of comprehensive survey literature that systematically analyzes and synthesizes developments in this evolving research field.
 
 <table>
   <tr>
