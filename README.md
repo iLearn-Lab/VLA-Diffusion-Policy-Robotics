@@ -133,6 +133,9 @@ Jie&nbsp;Wei,
 - **PoCo: Policy Composition from and for Heterogeneous Robot Learning**, RSS 2024. [[paper](https://arxiv.org/abs/2402.02511)]
 
 - **Π0: A Vision-Language-Action Flow Model for General Robot Control**, arXiv 2024. [[paper](https://arxiv.org/abs/2410.24164)]
+- **Π0.5: a Vision-Language-Action Model with Open-World Generalization**, arXiv 2025. [[paper](https://arxiv.org/abs/2504.16054)]
+- **Π∗0.6: a VLA That Learns From Experience**, arXiv 2025. [[paper](https://arxiv.org/abs/2511.14759)]
+- **Π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities**, arXiv 2026. [[paper](https://arxiv.org/abs/2604.15483)]
 
 
 
@@ -193,6 +196,9 @@ Jie&nbsp;Wei,
 - **Octo: An Open-Source Generalist Robot Policy**, RSS 2024. [[paper](https://arxiv.org/abs/2405.12213)] [[code](https://github.com/octo-models/octo)] [[website](https://octo-models.github.io/)]
 
 - **Π0: A Vision-Language-Action Flow Model for General Robot Control**, arXiv 2024. [[paper](https://arxiv.org/abs/2410.24164)]
+- **Π0.5: a Vision-Language-Action Model with Open-World Generalization**, arXiv 2025. [[paper](https://arxiv.org/abs/2504.16054)]
+- **Π∗0.6: a VLA That Learns From Experience**, arXiv 2025. [[paper](https://arxiv.org/abs/2511.14759)]
+- **Π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities**, arXiv 2026. [[paper](https://arxiv.org/abs/2604.15483)]
 - **Plan Diffuser: Grounding LLM Planners with Diffusion Models for Robotic Manipulation**, CRL_WS 2024. [[paper](https://openreview.net/forum?id=2a3sgm5YeX)]
 - **Scaling Robot Learning with Semantically Imagined Experience**, RSS 2023. [[paper](https://arxiv.org/abs/2302.11550)]
 
@@ -330,12 +336,21 @@ Jie&nbsp;Wei,
 - **ReorientDiff: Diffusion Model based Reorientation for Object Manipulation**, ICRA 2024. [[paper](https://arxiv.org/abs/2303.12700)] [[code](https://github.com/UtkarshMishra04/ReorientDiff)] [[website](https://umishra.me/ReorientDiff/)]
 
 - **Π0: A Vision-Language-Action Flow Model for General Robot Control**, arXiv 2024. [[paper](https://arxiv.org/abs/2410.24164)]
-
+- **Π0.5: a Vision-Language-Action Model with Open-World Generalization**, arXiv 2025. [[paper](https://arxiv.org/abs/2504.16054)]
+- **Π∗0.6: a VLA That Learns From Experience**, arXiv 2025. [[paper](https://arxiv.org/abs/2511.14759)]
+- **Π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities**, arXiv 2026. [[paper](https://arxiv.org/abs/2604.15483)]
+  
 - **Imitating Human Behaviour with Diffusion Models**, ICLR 2023. [[paper](https://arxiv.org/abs/2301.10677)] [[code](https://github.com/microsoft/Imitating-Human-Behaviour-w-Diffusion)]
 - **Goal-Conditioned Imitation Learning using Score-based Diffusion Policies**, RSS 2023. [[paper](https://arxiv.org/abs/2304.02532)] [[code](https://github.com/intuitive-robots/beso)] [[website](https://intuitive-robots.github.io/beso-website/)]
 - **ChainedDiffuser: Unifying Trajectory Diffusion and Keypose Prediction for Robotic Manipulation**, CoRL 2023. [[paper](https://openreview.net/forum?id=W0zgY2mBTA8)] [[code](https://github.com/zhouxian/act3d-chained-diffuser)] [[website](https://chained-diffuser.github.io/)]
-
-
+  
+- **Block-wise Adaptive Caching for Accelerating Diffusion Policy**, ICLR 2026. [[paper](https://arxiv.org/pdf/2506.13456)] [[code](github.com/ky-ji/BAC.git)] [[website](https://block-wise-adaptive-caching.github.io/)]
+  
+- **Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning**, ICML 2026. [[paper](https://arxiv.org/pdf/2601.12894)] [[code](https://github.com/ky-ji/SAG)] [[website](https://sparse-actiongen.github.io/)]
+- **VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching**, NeurIPS 2025. [[paper](https://arxiv.org/abs/2502.02175)] [[code](https://github.com/siyuhsu/vla-cache)] [[website](https://vla-cache.github.io/)]
+  
+- **EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models**, CVPR 2026. [[paper](https://arxiv.org/abs/2603.20236)] [[code](https://github.com/iLearn-Lab/CVPR26-EnergyAction)]
+- **EnsembleVLA: Ensemble Learning for Vision-Language Action Models**, ICML 2026. [[paper](https://openreview.net/attachment?id=neqx78aDMx&name=pdf)] [[code](https://github.com/MingC715/EnsembleVLA/)] 
 
 
 
@@ -359,6 +374,13 @@ Jie&nbsp;Wei,
 
 - **Multimodal Diffusion Transformer: Learning Versatile Behavior from Multimodal Goals**, RSS 2024. [[paper](https://arxiv.org/abs/2407.05996)] [[code](https://github.com/intuitive-robots/mdt_policy)] [[website](https://intuitive-robots.github.io/mdt_policy/)]
 - **Crossway Diffusion: Improving Diffusion-based Visuomotor Policy via Self-supervised Learning**, ICRA 2024. [[paper](https://arxiv.org/abs/2307.01849)]
+- **DINOv3-Diffusion Policy: Self-Supervised Large Visual Model for Visuomotor Diffusion Policy Learning**. [[paper](https://arxiv.org/abs/2509.17684)]
+- **Viewpoint Matters: Dynamically Optimizing Viewpoints with Masked Autoencoder for Visual Manipulation**, CoRR 2026. [[paper](https://arxiv.org/pdf/2602.04243)] [[website](https://sites.google.com/view/mae-select)]
+- **Lift3d policy: Lifting 2d foundation models for robust 3d robotic manipulation**, CVPR 2025. [[paper](https://arxiv.org/abs/2411.18623)] [[code](https://github.com/PKU-HMI-Lab/LIFT3D?tab=readme-ov-file)] [[website](https://lift3d-web.github.io/)] 
+- **Dino-wm: World models on pre-trained visual features enable zero-shot planning**, ICML 2025. [[paper](https://arxiv.org/pdf/2411.04983)] [[code](https://github.com/gaoyuezhou/dino_wm)] [[website](https://dino-wm.github.io/)] 
+- **ACT-JEPA: Novel Joint-Embedding Predictive Architecture for Efficient Policy Representation Learning**, IEEE Access. [[paper](https://arxiv.org/abs/2501.14622)] [[code](https://github.com/act-jepa/act-jepa)] [[website](https://act-jepa.github.io/)] 
+- **V-jepa 2: Self-supervised video models enable understanding, prediction and planning**. [[paper](https://arxiv.org/html/2506.09985v1)] [[code](https://github.com/facebookresearch/vjepa2)] [[website](https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/)] 
+- **Demo-JEPA: Joint-Embedding Predictive Architecture for One-shot Cross-Embodiment Imitation**. [[paper](https://arxiv.org/abs/2605.20811)] [[code](https://github.com/banban3forever/Demo-JEPA)] [[website](https://log2r.github.io/Demo-JEPA/)] 
 
 
 
