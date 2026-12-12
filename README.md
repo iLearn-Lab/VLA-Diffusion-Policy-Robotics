@@ -648,6 +648,20 @@ Jie&nbsp;Wei,
       <td>6</td>
       <td>70K</td>
     </tr>
+    <tr>
+      <td>
+        Modo<br>
+        <span class="links">
+          <a href="https://github.com/CLICKPCLICK/modo-sim">[code]</a>
+          <a href="https://huggingface.co/spaces/clickpclick/modo-pusht-env">[demo]</a>
+        </span>
+      </td>
+      <td>MuJoCo</td>
+      <td>Planar pusher</td>
+      <td>overhead camera</td>
+      <td>2</td>
+      <td>1K (Push-T expert)</td>
+    </tr>
   </tbody>
 </table>
 
